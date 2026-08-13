@@ -49,17 +49,17 @@ INSERT INTO produtos(nome,valor,estoque)
 VALUES('caneta','1.50','100');
 ```
 ---
-**Criação do DATABASE no servidor:**
-![alt text](image.png)
+>**Criação do DATABASE no servidor:**
+>![alt text](image.png)
 
 
-**Criação da tabela:**
-![alt text](image-1.png)
+>**Criação da tabela:**
+>![alt text](image-1.png)
 
 
-**Verificando os elementos da tabela:**
-![alt text](image-3.png)
-![alt text](image-4.png)
+>**Verificando os elementos da tabela:**
+>![alt text](image-3.png)
+>![alt text](image-4.png)
 
 
 
@@ -97,5 +97,5 @@ VALUES('caneta','1.50','100');
 
 
 
-**🏁 TABELA FINAL 🏁**
-![alt text](image-5.png)
+>**🏁 TABELA FINAL 🏁**
+>![alt text](image-5.png)
