@@ -45,7 +45,7 @@ sudo nano postegresql.conf
 
 5. Nas ultimas, linhas adicionais as seguintes configurações:
 
-![alt text](image-1.png)
+![alt text](image-2.png)
 
 ---
 **Criação do Banco De Dados**
